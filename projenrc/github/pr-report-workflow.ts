@@ -187,18 +187,8 @@ export class PrReportWorkflow extends Component {
           nodeVersionFile: options.nodeVersionFile,
         }),
         {
-          name: "Download the report artifact",
-          uses: ACTIONS.downloadArtifact,
-          with: {
-            "name": ARTIFACT_NAME,
-            "path": REPORT_DIR,
-            "run-id": `\${{ ${event}.id }}`,
-            "github-token": "${{ github.token }}",
-          },
-        },
-        {
           name: "Find the pull request",
-          id: "pr",
+          id: "find",
           env: {
             GH_TOKEN: "${{ github.token }}",
             REPO: "${{ github.repository }}",
@@ -212,13 +202,39 @@ export class PrReportWorkflow extends Component {
             "  echo \"::notice::No open pull request has the commit $HEAD_SHA. A newer commit replaced it, or the pull request is closed.\"",
             "  exit 0",
             "fi",
-            `if [ "$number" != "$(cat ${PR_NUMBER_FILE})" ]; then`,
-            "  echo \"::error::The pull request number in the artifact does not agree with pull request $number.\"",
+            "echo \"number=$number\" >> \"$GITHUB_OUTPUT\"",
+          ].join("\n"),
+        },
+        // A build of a pull request that closes before the build starts has no jobs and no
+        // artifact, so the download runs only for an open pull request.
+        {
+          name: "Download the report artifact",
+          if: "steps.find.outputs.number",
+          uses: ACTIONS.downloadArtifact,
+          with: {
+            "name": ARTIFACT_NAME,
+            "path": REPORT_DIR,
+            "run-id": `\${{ ${event}.id }}`,
+            "github-token": "${{ github.token }}",
+          },
+        },
+        {
+          name: "Read the changed files",
+          id: "pr",
+          if: "steps.find.outputs.number",
+          env: {
+            GH_TOKEN: "${{ github.token }}",
+            REPO: "${{ github.repository }}",
+            NUMBER: "${{ steps.find.outputs.number }}",
+          },
+          run: [
+            `if [ "$NUMBER" != "$(cat ${PR_NUMBER_FILE})" ]; then`,
+            "  echo \"::error::The pull request number in the artifact does not agree with pull request $NUMBER.\"",
             "  exit 1",
             "fi",
-            `gh api "repos/$REPO/pulls/$number/files" --paginate --jq '.[] | select(.status != "removed") | .filename' > ${CHANGED_FILE}`,
-            `added=$(gh api "repos/$REPO/pulls/$number/files" --paginate --jq '.[] | select(.status == "added" and (.filename | startswith("${options.entriesPath}/"))) | .filename' | wc -l | tr -d ' ')`,
-            "echo \"number=$number\" >> \"$GITHUB_OUTPUT\"",
+            `gh api "repos/$REPO/pulls/$NUMBER/files" --paginate --jq '.[] | select(.status != "removed") | .filename' > ${CHANGED_FILE}`,
+            `added=$(gh api "repos/$REPO/pulls/$NUMBER/files" --paginate --jq '.[] | select(.status == "added" and (.filename | startswith("${options.entriesPath}/"))) | .filename' | wc -l | tr -d ' ')`,
+            "echo \"number=$NUMBER\" >> \"$GITHUB_OUTPUT\"",
             "echo \"added=$added\" >> \"$GITHUB_OUTPUT\"",
           ].join("\n"),
         },
