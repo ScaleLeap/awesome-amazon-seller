@@ -27,16 +27,8 @@ jobs:
         uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020
         with:
           node-version-file: .node-version
-      - name: Download the report artifact
-        id: download_the_report_artifact
-        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
-        with:
-          name: pr-report
-          path: /tmp/pr-report
-          run-id: ${{ github.event.workflow_run.id }}
-          github-token: ${{ github.token }}
       - name: Find the pull request
-        id: pr
+        id: find
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
@@ -49,13 +41,31 @@ jobs:
             echo "::notice::No open pull request has the commit $HEAD_SHA. A newer commit replaced it, or the pull request is closed."
             exit 0
           fi
-          if [ "$number" != "$(cat /tmp/pr-report/pr-number.txt)" ]; then
-            echo "::error::The pull request number in the artifact does not agree with pull request $number."
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+      - name: Download the report artifact
+        id: download_the_report_artifact
+        if: steps.find.outputs.number
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: pr-report
+          path: /tmp/pr-report
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+      - name: Read the changed files
+        id: pr
+        if: steps.find.outputs.number
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          NUMBER: ${{ steps.find.outputs.number }}
+        run: |-
+          if [ "$NUMBER" != "$(cat /tmp/pr-report/pr-number.txt)" ]; then
+            echo "::error::The pull request number in the artifact does not agree with pull request $NUMBER."
             exit 1
           fi
-          gh api "repos/$REPO/pulls/$number/files" --paginate --jq '.[] | select(.status != "removed") | .filename' > /tmp/pr-report/changed.txt
-          added=$(gh api "repos/$REPO/pulls/$number/files" --paginate --jq '.[] | select(.status == "added" and (.filename | startswith("data/entries/"))) | .filename' | wc -l | tr -d ' ')
-          echo "number=$number" >> "$GITHUB_OUTPUT"
+          gh api "repos/$REPO/pulls/$NUMBER/files" --paginate --jq '.[] | select(.status != "removed") | .filename' > /tmp/pr-report/changed.txt
+          added=$(gh api "repos/$REPO/pulls/$NUMBER/files" --paginate --jq '.[] | select(.status == "added" and (.filename | startswith("data/entries/"))) | .filename' | wc -l | tr -d ' ')
+          echo "number=$NUMBER" >> "$GITHUB_OUTPUT"
           echo "added=$added" >> "$GITHUB_OUTPUT"
       - name: Render the report
         id: report
