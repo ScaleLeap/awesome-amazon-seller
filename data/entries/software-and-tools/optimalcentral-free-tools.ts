@@ -6,5 +6,5 @@ import type { EntryOptions } from "../../../projenrc/entry.ts";
 export const entry = {
   name: "OptimalCentral Free Tools",
   url: "https://www.optimalcentral.com/tools",
-  description: "Free Amazon title character counter (75-character limit), search terms byte counter (249 bytes, spaces and punctuation not counted), ACOS calculator, referral fee calculator, listing standards check and negative review check. The first four need no signup.",
+  description: "Free Amazon title and search term length counters, ACOS and referral fee calculators, and listing and review policy checks. Most need no sign-up.",
 } satisfies EntryOptions;
