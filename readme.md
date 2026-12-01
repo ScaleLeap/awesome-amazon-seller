@@ -33,6 +33,7 @@
 - [CorpusIQ](https://www.corpusiq.io) - Connects ChatGPT, Claude and Perplexity read-only to Amazon Seller, Shopify, GA4, QuickBooks and 40+ other systems, and answers questions about the business with the source of each number. From $29.95 a month, with a 30-day free trial.
 - [DataHawk](https://www.datahawk.co/) - An end-to-end platform, with full data control, intuitive dashboards and AI-powered guidance and automation.
 - [EconoFlip](https://econoflip.com) - Free Chrome extension that shows the Buy Box price, FBA and referral fees, sales tax and estimated net profit of each product while you browse a supported store's website in Canada or the US.
+- [EDIParse](https://ediparse.com/) - Browser-local ANSI X12 EDI parser and converter for Amazon Vendor Central 850, 855, 856, 810, and 820 transactions. Exports Excel, QuickBooks IIF/QBO, and 4x6 GS1-128 SSCC-18 labels. Free plan. [GitHub](https://github.com/laozhang713/ansi-x12-edi-sample-files)
 - [Eva](https://eva.guru/) - Connects the most important aspects of your Amazon business into a single intuitive dashboard - price management, replenishments, reimbursements, analytics.
 - [Fbaleaks](https://fbaleaks.com) - Audits FBA inventory and reimbursement reports in the browser. Finds lost or damaged units that Amazon did not reimburse, sorts SKUs to keep, reprice or remove, and drafts appeal letters. Free tools and a one-time paid audit.
 - [FeedbackExpress](https://www.feedbackexpress.com/) - Makes it easy to improve your Amazon seller rating through effective, automated feedback requests.
