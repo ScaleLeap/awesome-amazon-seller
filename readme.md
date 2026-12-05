@@ -24,6 +24,7 @@
 - [amazon-error-compliance-skills](https://github.com/inchTodd/amazon-error-compliance-skills) - MIT-licensed agent skills (Claude, Cursor) that pre-check deal and Prime Exclusive Discount prices, explain coupon errors and triage listing upload error codes from numbers the seller types in. Runs locally and asks for no Seller Central or SP-API credentials.
 - [amztool](https://amztool.me) - Open-web Sponsored Products bulk-sheet generator. Reusable keyword dictionaries, one-click ad-group cloning, exports upload-ready .xlsx. Free tier.
 - [aShop](https://ashop.co) - Effortless microsites for Amazon Sellers. Marketing tool that delivers branded store experience to bring more business and maximize profits.
+- [Asin](https://www.asin.dev/) - Tracks Amazon prices and offers in 11 marketplaces with a scheduled watchlist, full price history and price drop, back in stock and target price alerts, plus a REST API and an MCP server. Free plan available. [MCP server](https://github.com/asindotdev/asin-mcp)
 - [B2B Supplier Hub](https://b2bsupplierhub.com) - Supplier discovery for Amazon wholesale sellers and resellers. Search by brand, product or UPC to see which distributors carry an item, wholesale cost ranges, stock levels and last-updated dates; pay only to reveal a distributor. Chrome extension shows distributors behind Amazon listings. Free plan.
 - [BQool](https://www.bqool.com/) - Scheduled repricing, compete against buy box price, comprehensive dashboard & reports, repricing history log.
 - [BulkBarcode Generator](https://bulkbarcode-generator.com) - Makes FNSKU, UPC, EAN-13, Code 128 and QR labels in bulk from an Excel or CSV file, and exports print-ready PDF rolls for thermal printers. Runs in the browser. Free plan.
@@ -53,6 +54,7 @@
 - [Listimo](https://listimo.ai/en/) - AI listing checker (score 0-100) and generator for Amazon titles, bullet points, A+ content, listing images and video from one product photo. First check free without signup; credits instead of a subscription.
 - [ListingPic](https://listingpic.com/amazon-product-image-checker/) - Free browser-based tool for checking Amazon product images and marketplace listing thumbnails before publishing.
 - [MerchantWords](https://www.merchantwords.com/) - Finds highly specific keyword phrases that help buyers find what you are selling.
+- [Notifcentral](https://www.notifcentral.com/) - iOS and Android app for monitoring FBA fee estimate changes, Buy Box loss, listing issues, account health, orders and buyer cancellations, held funds, reimbursements, payouts, and profit margin. From $9.99 per month.
 - [Off Hours](https://www.off-hours.app) - Amazon Ads dayparting, budget and bid rules for Seller Central and Vendor Central accounts in all regions. Rules run on the schedules and conditions you set, checked every 15 minutes. Flat $149 per month per Ads account. 14-day free trial.
 - [OptimalCentral Free Tools](https://www.optimalcentral.com/tools) - Free Amazon title and search term length counters, ACOS and referral fee calculators, and listing and review policy checks. Most need no sign-up.
 - [Packrift Packaging Fit Lab](https://packrift.github.io/packaging-fit-lab/) - Free packaging fit tool for comparing item dimensions against carton and mailer options before FBA or merchant-fulfilled shipping.
@@ -120,6 +122,7 @@
 - [chdh-tools-dataset](https://github.com/launotice-lang/chdh-tools-dataset) - Open dataset (CC BY 4.0) of 1,210 cross-border e-commerce tools, including major Amazon seller tools (Helium 10, Jungle Scout, Keepa, FastMoss). JSON/CSV format with categories, pricing, and editorial ratings.
 - [EcomPick](https://ecompick.com/) - Directory of AI tools, MCP servers and agent skills for ecommerce sellers, including Amazon seller operations and advertising.
 - [FBA Monthly](https://fbamonthly.com) - Newsletter with an across-the-board summary of the month's most important news articles and blog posts regarding Amazon businesses.
+- [FBA Prep List](https://fbapreplist.com/) - Free directory of 352 US Amazon FBA prep centers, searchable by state and service.
 - [r/FulfillmentByAmazon](https://www.reddit.com/r/FulfillmentByAmazon/) - Subreddit for FBA sellers.
 
 ---
