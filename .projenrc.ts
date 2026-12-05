@@ -209,9 +209,22 @@ pinActions(gitHub);
 const buildWorkflow = new build.BuildWorkflow(project, {
   buildTask: project.buildTask,
   runsOn: RUNS_ON,
-  preBuildSteps: installSteps({
-    nodeVersionFile,
-  }),
+  preBuildSteps: [
+    ...installSteps({
+      nodeVersionFile,
+    }),
+    // awesome-lint reads the GitHub topics of the repository at the push URL of "origin". For a
+    // pull request from a fork, "origin" is the fork, which has no topics. The build never pushes,
+    // so the push URL can name the base repository.
+    {
+      name: "Lint against the base repository",
+      if: "github.event_name == 'pull_request'",
+      env: {
+        BASE_REPO: "${{ github.repository }}",
+      },
+      run: "git remote set-url --push origin \"https://github.com/$BASE_REPO.git\"",
+    },
+  ],
   mutableBuild: false,
   env: {
     [FINDINGS_FILE_ENV]: FINDINGS_FILE,
