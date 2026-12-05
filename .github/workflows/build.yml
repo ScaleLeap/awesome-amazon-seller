@@ -32,6 +32,11 @@ jobs:
           cache: pnpm
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
+      - name: Lint against the base repository
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REPO: ${{ github.repository }}
+        run: git remote set-url --push origin "https://github.com/$BASE_REPO.git"
       - name: build
         run: npx projen@0.104.17 build
       - name: Save the pull request number
