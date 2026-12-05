@@ -8,12 +8,3 @@ export const entry = {
   url: "https://fbapreplist.com/",
   description: "Free directory of 352 US Amazon FBA prep centers, searchable by state and service.",
 } satisfies EntryOptions;
-
-
-
-
-
-
-
-
-
