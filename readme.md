@@ -62,6 +62,7 @@
 - [Perpetua](https://perpetua.io/) - Advertising software and managed services for Amazon, Instacart and other marketplaces, plus Amazon DSP and Google Ads. Formerly Sellics.
 - [PixVibe](https://pixvibe.ai/tools/remove-background) - Browser-based background remover that exports product photos on a white or transparent background, with tools to compress, resize and crop images. Free for single images, with no account.
 - [Prisync](https://prisync.com/) - Price monitoring & tracking SaaS with dynamic pricing and automatching engine.
+- [Profit Cyclops](https://profitcyclops.com/) - Tracks profit and loss across Amazon, Walmart, TikTok Shop, Shopify and eBay, with COGS, inventory, fee, ad and FBA reimbursement reports, an MCP connector for AI assistants, and a 7-day free trial.
 - [RefVid](https://refvid.com) - AI product video generator that keeps label, logo and packaging consistent across clips, from 1-10 photos or an Amazon product link. Free credits on sign-up.
 - [ScrapeUnblocker](https://docs.scrapeunblocker.com/plugins/amazon) - Web scraping API with Amazon endpoints that return JSON: product pages, search results with sponsored and Prime flags, Best Sellers and other ranked lists, and reviews, across Amazon's regional marketplaces. Also available as an MCP server.
 - [Sellantica](https://sellantica.ai) - Amazon PPC automation for sellers and agencies: one-click campaign structures, keyword harvesting from auto campaigns, bid optimization with explainable reasoning, and per-product P&L. EU-hosted.
