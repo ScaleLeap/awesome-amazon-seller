@@ -67,6 +67,7 @@
 - [Perpetua](https://perpetua.io/) - Advertising software and managed services for Amazon, Instacart and other marketplaces, plus Amazon DSP and Google Ads. Formerly Sellics.
 - [PixVibe](https://pixvibe.ai/tools/remove-background) - Browser-based background remover that exports product photos on a white or transparent background, with tools to compress, resize and crop images. Free for single images, with no account.
 - [Prisync](https://prisync.com/) - Price monitoring & tracking SaaS with dynamic pricing and automatching engine.
+- [Profit Cyclops](https://profitcyclops.com/) - Tracks profit and loss across Amazon, Walmart, TikTok Shop, Shopify and eBay, with COGS, inventory, fee, ad and FBA reimbursement reports, an MCP connector for AI assistants, and a 7-day free trial.
 - [ProofSKU](https://proofsku.com/tools) - Free browser tools for UPC, EAN and GTIN codes: check digit calculator, list validator, fix for leading zeros lost in Excel, GTIN to UPC converter and dimensional weight. Nothing leaves the browser.
 - [Rainsight](https://rainsight.io) - Compares each ASIN against its own sales history each morning, and gives a short list of what changed in sales, conversion, price, Buy Box or stock, with the figures behind each item. 30-day free trial.
 - [RefVid](https://refvid.com) - AI product video generator that keeps label, logo and packaging consistent across clips, from 1-10 photos or an Amazon product link. Free credits on sign-up.
