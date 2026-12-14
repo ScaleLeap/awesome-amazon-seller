@@ -20,6 +20,8 @@ Do not:
 - Add guru courses.
 - Add affiliate links or tracking parameters, such as `?ref=` or `?utm_source=`.
 
+Similar resources are welcome. We judge each resource on its own quality, so a similar resource in the list is not a reason to reject it.
+
 If the resource does not fit a category, send it anyway. We can add a new category.
 
 ## Option 1: Open an issue
