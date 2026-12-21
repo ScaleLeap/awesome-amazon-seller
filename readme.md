@@ -78,6 +78,7 @@
 - [RefVid](https://refvid.com) - AI product video generator that keeps label, logo and packaging consistent across clips, from 1-10 photos or an Amazon product link. Free credits on sign-up.
 - [ReviewFlow AI](https://revanaly.com) - Groups exported Amazon reviews by complaint, ranks the complaints by the number of buyers affected, and gives a list of listing, product and after-sales fixes. 3 free analyses a month.
 - [ScrapeUnblocker](https://docs.scrapeunblocker.com/plugins/amazon) - Web scraping API with Amazon endpoints that return JSON: product pages, search results with sponsored and Prime flags, Best Sellers and other ranked lists, and reviews, across Amazon's regional marketplaces. Also available as an MCP server.
+- [ScrapingRabbit Amazon Keyword Tool](https://scrapingrabbit.com/free-tools/amazon-keyword-tool) - Shows the suggestions of the Amazon search box for a seed phrase, for listing keywords, ad terms and product ideas. Free in the browser, and also available as a JSON API.
 - [Sellantica](https://sellantica.ai) - Amazon PPC automation for sellers and agencies: one-click campaign structures, keyword harvesting from auto campaigns, bid optimization with explainable reasoning, and per-product P&L. EU-hosted.
 - [Seller Calculators](https://sellercalculators.com) - Free Amazon fee and profit margin decision tools for multi-channel sellers.
 - [SellerApp](https://www.sellerapp.com/) - Product research, product ideas, listing quality, product alerts, product source, keyword research, ppc analyzer, and more.
