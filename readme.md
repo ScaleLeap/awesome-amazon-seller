@@ -102,6 +102,7 @@
 - [xSellco](https://www.xsellco.com/) - Centralize customer queries, target positive feedback by requesting reviews from happy customers, automatically reprice.
 - [Z Product AI](https://zproductai.com/) - Free AI tools for product photos on a pure white background, photos on fashion models, a main image checker and listing text. No sign-up.
 - [zonfy Free Seller Tools](https://zonfy.app/tools) - Free, no-signup browser tools for Amazon listings: main image compliance checker, A+ Content module size tool, title and listing analyzer, backend search terms byte counter, Brand Registry eligibility checker and a profit calculator.
+- [Zupricer](https://zupricer.com/) - Amazon repricer that changes prices through the SP-API when offers change, with rules for the Buy Box owner, fulfillment method and seller rating, and minimum and maximum prices. 14-day free trial.
 
 ## Product Research and Pre-Launch
 
