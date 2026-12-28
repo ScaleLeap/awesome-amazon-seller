@@ -15,6 +15,7 @@
 
 ## Software and Tools
 
+- [1688 Supplier Red Flag Checker](https://miracletools.studio/free/1688-supplier-red-flag-checker/) - Scores a 1688 supplier on 17 warning signs, such as business scope, repeat-buyer rate and payment to a personal account, and gives a 0-100 risk score with the checks to do first. Free, runs in the browser.
 - [Acalcia](https://acalcia.com) - Free, no-signup browser suite of seller calculators including an Amazon FBA fee and profit calculator, plus pricing, margin, and break-even tools. No login or paywall.
 - [AdsTurbo](https://adsturbo.ai) - AI video ad generator: turn an Amazon product link into short video ads with AI UGC actors, translate into 35+ languages. Free plan.
 - [Advigator](https://www.advigator.com) - Amazon advertising software.
