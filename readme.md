@@ -120,6 +120,7 @@
 - [WisePPC Amazon Keyword Generator](https://wiseppc.com/free-tools/amazon-keyword-generator/) - Free keyword ideas for a product term in 16 Amazon countries, each marked as a direct match or a related term. Filters for brand names and plural or word-order variants, copy and CSV export. 25 searches a day with no sign-up.
 - [xSellco](https://www.xsellco.com/) - Centralize customer queries, target positive feedback by requesting reviews from happy customers, automatically reprice.
 - [Z Product AI](https://zproductai.com/) - Free AI tools for product photos on a pure white background, photos on fashion models, a main image checker and listing text. No sign-up.
+- [Zestify7 Amazon FBA Fee Calculator](https://zestify7.online/amazon-fba-fee-calculator/) - Calculates 2026 Amazon US FBA referral fees, size-tier fulfillment, storage, PPC ACOS, COGS, inbound shipping, ROI %, and break-even price in the browser. Free, no sign-up.
 - [zonfy Free Seller Tools](https://zonfy.app/tools) - Free, no-signup browser tools for Amazon listings: main image compliance checker, A+ Content module size tool, title and listing analyzer, backend search terms byte counter, Brand Registry eligibility checker and a profit calculator.
 - [Zupricer](https://zupricer.com/) - Amazon repricer that changes prices through the SP-API when offers change, with rules for the Buy Box owner, fulfillment method and seller rating, and minimum and maximum prices. 14-day free trial.
 
