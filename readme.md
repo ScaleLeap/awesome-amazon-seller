@@ -124,6 +124,8 @@
 - [zonfy Free Seller Tools](https://zonfy.app/tools) - Free, no-signup browser tools for Amazon listings: main image compliance checker, A+ Content module size tool, title and listing analyzer, backend search terms byte counter, Brand Registry eligibility checker and a profit calculator.
 - [Zupricer](https://zupricer.com/) - Amazon repricer that changes prices through the SP-API when offers change, with rules for the Buy Box owner, fulfillment method and seller rating, and minimum and maximum prices. 14-day free trial.
 
+- [WareRushAI](https://warerushai.com) - European e-commerce ERP and WMS with mobile barcode stocktake, forced dispatch controls, composite product bundles, and multi-warehouse inventory sync for Amazon EU and 165+ Mirakl marketplaces.
+
 ## Product Research and Pre-Launch
 
 - [Amazon Product Opportunity Explorer](https://sell.amazon.com/tools/product-opportunity-explorer) - Official Amazon tool for exploring product opportunity niches and reviewing demand, competition, and search trends.
